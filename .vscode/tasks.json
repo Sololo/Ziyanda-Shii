@@ -1,0 +1,34 @@
+{
+   "version": "2.0.0",
+   "tasks": [
+       {
+           "type": "cppbuild",
+           "label": "Build with SFML 2.6.1",
+           "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+           "args": [
+               "-fdiagnostics-color=always",
+               "-g",
+               "${file}",
+               "-std=c++11",
+               "-I", "C:/msys64/ucrt64/include",
+               "-L", "C:/msys64/ucrt64/lib",
+               "-o",
+               "${fileDirname}\\${fileBasenameNoExtension}.exe",
+               "-lsfml-graphics",
+               "-lsfml-window",
+               "-lsfml-system"
+           ],
+           "options": {
+               "cwd": "${fileDirname}"
+           },
+           "problemMatcher": [
+               "$gcc"
+           ],
+           "group": {
+               "kind": "build",
+               "isDefault": true
+           },
+           "detail": "SFML 2.6.1 via MSYS2"
+       }
+   ]
+}
